@@ -1,0 +1,22 @@
+[package]
+name = "depaudit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+license = "MIT OR Apache-2.0"
+description = "Offline software-composition analysis for JavaScript/npm: detect dependencies from HTML/JS/lockfiles, match an embedded OSV advisory dataset, and emit a CycloneDX SBOM. No network, no npm."
+repository = "https://github.com/yehormamaiev/depaudit"
+readme = "README.md"
+keywords = ["sca", "sbom", "vulnerability", "npm", "security"]
+categories = ["development-tools", "parsing"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+regex = "1.10"
+sha2 = "0.10"
+semver = "1.0"
+flate2 = "1"
+uuid = { version = "1", features = ["v4"] }
+chrono = "0.4"
+tracing = "0.1"
